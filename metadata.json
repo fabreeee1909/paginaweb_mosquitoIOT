@@ -1,0 +1,5 @@
+{
+  "name": "IoT Mosquito Monitor Dashboard",
+  "description": "A real-time dashboard to monitor temperature, humidity, and insect detections from IoT devices using Firebase. It displays daily summaries, real-time charts, and insect counts.",
+  "requestFramePermissions": []
+}
